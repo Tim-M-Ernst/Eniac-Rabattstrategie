@@ -1,0 +1,7 @@
+# Locally supplied source data
+/data/raw/
+/notebooks/data/raw/
+
+# Generated cleaned datasets
+/cleaned_data/
+/notebooks/cleaned_data/
